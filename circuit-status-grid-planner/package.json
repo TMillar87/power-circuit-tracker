@@ -1,0 +1,30 @@
+{
+  "name": "circuit-status-grid-planner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sandbox switching status tracker and distribution grid planning simulator for municipal electric utilities.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "seed:geo": "node scripts/convert-gis-placeholder.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "typescript": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {
+    "eslint": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "vitest": "latest",
+    "jsdom": "latest"
+  }
+}
